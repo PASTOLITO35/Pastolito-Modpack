@@ -1,0 +1,226 @@
+{
+  "version": "V3",
+  "server": "193.135.10.184",
+  "port": 20008,
+  "queryPort": 20009,
+  "remoteUrl": "",
+  "mods": [
+    {
+      "name": "CBA_A3",
+      "id": "450814997"
+    },
+    {
+      "name": "ace",
+      "id": "463939057"
+    },
+    {
+      "name": "JCA - MSA APR",
+      "id": "3508762433"
+    },
+    {
+      "name": "Zeus Enhanced",
+      "id": "1779063631"
+    },
+    {
+      "name": "Speshal Core",
+      "id": "3283642267"
+    },
+    {
+      "name": "ACE3 Arsenal Extended - Core",
+      "id": "2522638637"
+    },
+    {
+      "name": "Crows Zeus Additions",
+      "id": "2447965207"
+    },
+    {
+      "name": "WebKnight Flashlights and Headlamps",
+      "id": "2572487482"
+    },
+    {
+      "name": "WBK Immersive Animations",
+      "id": "3165450999"
+    },
+    {
+      "name": "Heavy Weapons Framework",
+      "id": "3328314886"
+    },
+    {
+      "name": "Drake SFX SOUND",
+      "id": "3497926637"
+    },
+    {
+      "name": "Advanced Vault System: Remastered",
+      "id": "2794721649"
+    },
+    {
+      "name": "JCA - Infantry Arsenal",
+      "id": "3333302397"
+    },
+    {
+      "name": "Breach - Rewrite",
+      "id": "3283645995"
+    },
+    {
+      "name": "Animated Recoil coefficient changer",
+      "id": "2623341670"
+    },
+    {
+      "name": "Project SFX: Remastered",
+      "id": "2129532219"
+    },
+    {
+      "name": "cTAB Advanced [BETA]",
+      "id": "3438246217"
+    },
+    {
+      "name": "Crows Electronic Warfare",
+      "id": "2515887728"
+    },
+    {
+      "name": "Enhanced First Aid Kits   |   IFAK / AFAK / MFAK / Narc Box",
+      "id": "3809430149"
+    },
+    {
+      "name": "Vehicle APS",
+      "id": "3809353834"
+    },
+    {
+      "name": "Enhanced Utility Pouches",
+      "id": "3812667721"
+    },
+    {
+      "name": "EW Drone Jammer",
+      "id": "3804407201"
+    },
+    {
+      "name": "Military Container Systems",
+      "id": "3844340520"
+    },
+    {
+      "name": "3den Enhanced",
+      "id": "623475643"
+    },
+    {
+      "name": "Drake Music",
+      "id": "3484218252"
+    },
+    {
+      "name": "Modular Shoothouse Parts",
+      "id": "2975882889"
+    },
+    {
+      "name": "O&T Expansion Eden",
+      "id": "1923321700"
+    },
+    {
+      "name": "PLP All in One",
+      "id": "1960024802"
+    },
+    {
+      "name": "JCA - M50 APR",
+      "id": "3234562620"
+    },
+    {
+      "name": "JCA - NBCD Suit",
+      "id": "3655471051"
+    },
+    {
+      "name": "Milsim Structures",
+      "id": "3336740643"
+    },
+    {
+      "name": "CUP Terrains - Core",
+      "id": "583496184"
+    },
+    {
+      "name": "Global Ops Terrains",
+      "id": "2917444360"
+    },
+    {
+      "name": "RHSAFRF",
+      "id": "843425103"
+    },
+    {
+      "name": "RHSUSAF",
+      "id": "843577117"
+    },
+    {
+      "name": "Pinned Down Feat Of Arms",
+      "id": "3830239722"
+    },
+    {
+      "name": "ReArma US Weapons",
+      "id": "3770609240"
+    },
+    {
+      "name": "Blastcore CoB Edition",
+      "id": "3784954744"
+    },
+    {
+      "name": "JSRS SOUNDMOD 2025",
+      "id": "3407948300"
+    },
+    {
+      "name": "AIO - Arma Inventory Overhaul (Beta)",
+      "id": "3830570288"
+    },
+    {
+      "name": "VSM All-In-One Collection",
+      "id": "823636749"
+    },
+    {
+      "name": "Modern House Building",
+      "id": "1815279043"
+    },
+    {
+      "name": "Maison Moderne",
+      "id": "1449806479"
+    },
+    {
+      "name": "Concessionnaire automobile",
+      "id": "3538271648"
+    },
+    {
+      "name": "Harbor Point Office Tower (ArmaForge)",
+      "id": "3820803203"
+    },
+    {
+      "name": "COXHOUND Security Essentials",
+      "id": "2385328042"
+    },
+    {
+      "name": "Showdown Posture",
+      "id": "3687909045"
+    },
+    {
+      "name": "Enhanced Movement",
+      "id": "333310405"
+    },
+    {
+      "name": "Advanced Rappelling",
+      "id": "713709341"
+    },
+    {
+      "name": "Advanced Urban Rappelling",
+      "id": "730310357"
+    },
+    {
+      "name": "EP Mission Objects",
+      "id": "3740621981"
+    },
+    {
+      "name": "Alessio Cars Pack V2",
+      "id": "1397041325"
+    },
+    {
+      "name": "Alessio Cars Covering pack",
+      "id": "1412588511"
+    }
+  ],
+  "dlc": [
+    "ef",
+    "ws",
+    "rf"
+  ]
+}
