@@ -1,10 +1,10 @@
 {
-  "version": "V3.1",
-  "news": "Bienvenue sur Pastolito ! Le système de synchronisation est opérationnel.",
+  "version": "V3.2",
   "server": "193.135.10.184",
   "port": 20008,
   "queryPort": 20009,
   "remoteUrl": "",
+  "news": "Le panneau d\u0027administration Pastolito est d\u00E9sormais op\u00E9rationnel !",
   "mods": [
     {
       "name": "CBA_A3",
@@ -111,7 +111,7 @@
       "id": "2975882889"
     },
     {
-      "name": "O&T Expansion Eden",
+      "name": "O\u0026T Expansion Eden",
       "id": "1923321700"
     },
     {
