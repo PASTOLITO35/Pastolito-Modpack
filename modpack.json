@@ -1,5 +1,6 @@
 {
-  "version": "V3",
+  "version": "V3.1",
+  "news": "Bienvenue sur Pastolito ! Le système de synchronisation est opérationnel.",
   "server": "193.135.10.184",
   "port": 20008,
   "queryPort": 20009,
